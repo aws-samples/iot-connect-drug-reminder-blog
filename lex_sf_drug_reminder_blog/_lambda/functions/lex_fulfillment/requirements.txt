@@ -1,2 +1,2 @@
-requests==2.32.5
+requests==2.33.0
 simple-salesforce==1.12.9
